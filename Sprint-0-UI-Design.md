@@ -1,1 +1,1 @@
-# UI Design for Sprint 0
+![Sprint 0 Design Idea](https://github.com/Make-Code/chatty-monkey/blob/master/UX/RoughDesign/Sprint0/Screen%20Shot%202019-10-13%20at%2010.40.09%20PM.png)
